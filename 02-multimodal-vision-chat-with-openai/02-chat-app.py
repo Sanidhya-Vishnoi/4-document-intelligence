@@ -53,7 +53,7 @@ def main():
                 print("Getting a response ...\n")
 
                 # Get a response to image input
-                image_url = "https://github.com/MicrosoftLearning/mslearn-ai-vision/raw/refs/heads/main/Labfiles/gen-ai-vision/orange.jpeg"
+                image_url = "https://github.com/Sanidhya-Vishnoi/4-document-intelligence/blob/main/02-multimodal-vision-chat-with-openai/orange.jpeg"
                 image_format = "jpeg"
                 request = Request(image_url, headers={"User-Agent": "Mozilla/5.0"})
                 image_data = base64.b64encode(urlopen(request).read()).decode("utf-8")
