@@ -20,7 +20,7 @@ def main():
 
 
         # Set analysis settings
-        fileUri = "https://github.com/MicrosoftLearning/mslearn-ai-information-extraction/blob/main/Labfiles/prebuilt-doc-intelligence/sample-invoice/sample-invoice.pdf?raw=true"
+        fileUri = "https://github.com/Sanidhya-Vishnoi/4-document-intelligence/blob/main/05-document-intelligence-invoice-analyzer/sample-invoice.pdf?raw=true"
         fileLocale = "en-US"
         fileModelId = "prebuilt-invoice"
 
